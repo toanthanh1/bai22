@@ -1,0 +1,143 @@
+autogen/sl_device_init_clocks.o: ../autogen/sl_device_init_clocks.c \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\toolchain\inc\sl_gcc_preinclude.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\service\device_init\inc\sl_device_init_clocks.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_status.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_cmu.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\em_device.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p632f512gm48.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\core_cm4.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\cmsis_version.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\cmsis_compiler.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\cmsis_gcc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\mpu_armv7.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\system_efr32bg13p.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_msc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_emu.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rmu.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_crypto.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_gpio_p.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_gpio.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_prs_ch.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_prs.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_ldma_ch.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_ldma.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_fpueh.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_gpcrc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_timer_cc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_timer.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_usart.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_leuart.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_letimer.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_cryotimer.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_pcnt.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_i2c.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_adc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_acmp.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_vdac_opa.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_vdac.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_csen.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense_st.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense_buf.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense_ch.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtcc_cc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtcc_ret.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtcc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtc_comp.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtc.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_wdog_pch.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_wdog.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_etm.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_idac.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_smu.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_trng.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_dma_descriptor.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_devinfo.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_romtable.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_prs_signals.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_dmareq.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_af_ports.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_af_pins.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_assert.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_bus.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_core.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_core_generic.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_common.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_assert.h \
+ C:\Users\toan\SimplicityStudio\v5_workspace\bai22\autogen/sl_component_catalog.h \
+ C:\Users\toan\SimplicityStudio\v5_workspace\bai22\config/emlib_core_debug_config.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_cmu_compat.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_gpio.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_enum.h \
+ d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\sli_em_cmu.h
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\toolchain\inc\sl_gcc_preinclude.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\service\device_init\inc\sl_device_init_clocks.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_status.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_cmu.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\em_device.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p632f512gm48.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\core_cm4.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\cmsis_version.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\cmsis_compiler.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\cmsis_gcc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\cmsis\core\include\mpu_armv7.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\system_efr32bg13p.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_msc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_emu.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rmu.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_crypto.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_gpio_p.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_gpio.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_prs_ch.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_prs.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_ldma_ch.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_ldma.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_fpueh.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_gpcrc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_timer_cc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_timer.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_usart.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_leuart.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_letimer.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_cryotimer.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_pcnt.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_i2c.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_adc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_acmp.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_vdac_opa.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_vdac.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_csen.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense_st.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense_buf.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense_ch.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_lesense.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtcc_cc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtcc_ret.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtcc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtc_comp.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_rtc.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_wdog_pch.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_wdog.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_etm.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_idac.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_smu.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_trng.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_dma_descriptor.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_devinfo.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_romtable.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_prs_signals.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_dmareq.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_af_ports.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\device\siliconlabs\efr32bg13p\include\efr32bg13p_af_pins.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_assert.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_bus.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_core.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_core_generic.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_common.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_assert.h:
+C:\Users\toan\SimplicityStudio\v5_workspace\bai22\autogen/sl_component_catalog.h:
+C:\Users\toan\SimplicityStudio\v5_workspace\bai22\config/emlib_core_debug_config.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_cmu_compat.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\em_gpio.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\common\inc\sl_enum.h:
+d:\gecko_sdk_4_4_5-002\gecko_sdk_4_4_5\platform\emlib\inc\sli_em_cmu.h:
